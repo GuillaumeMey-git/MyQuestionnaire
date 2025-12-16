@@ -1,0 +1,64 @@
+.error{
+    color: red;
+    background-color: rgb(231, 163, 163);
+    padding: 10px;
+    margin: auto;
+    text-align: center;
+    width: 50%;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    border: solid 1px red;
+}
+.titre{
+    font-size: 25px;
+    margin-top: 30px;
+    font-weight: bold;
+    margin-left: 10%;
+    margin-bottom: 50px;
+}
+.allQuestionnaire{
+    margin-left: 15%;
+}
+.categorieContainer{
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+.select{
+    margin-top: 10px;
+    font-size: 18px;
+}
+.nomQuestionnaire{
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+.nomQuestionnaire input{
+    font-size: 18px;
+    width: 50%;
+    padding-left: 3px;
+}
+.question{
+    font-size: 20px;
+    font-style: italic;
+}
+.questionInput{
+    width: 60%;
+    font-size: 18px;
+    padding-left: 3px;
+}
+.reponses{
+    font-size: 20px;
+    width: 50%;
+}
+.reponses input{
+    width: 40%;
+    font-size: 16px;
+    padding-left: 3px;
+}
+.envoyer{
+    display: block;
+    margin: auto;
+    padding: 5px;
+    margin-top: 150px;
+    margin-bottom: 150px;
+    font-size: 20px;
+}

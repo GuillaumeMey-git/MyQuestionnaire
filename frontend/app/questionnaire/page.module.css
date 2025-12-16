@@ -1,0 +1,44 @@
+.titre{
+    font-size: 25px;
+    margin-top: 30px;
+    font-weight: bold;
+    margin-left: 15%;
+    margin-bottom: 50px;
+}
+.question{
+    border: solid 2px;
+    border-radius: 5px;
+    width: 50%;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-top: 50px;
+    padding: 30px;
+
+}
+
+.repContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 10%;
+    justify-content: center;
+}
+
+.repContainer button{
+    padding: 10px 30px 10px 30px;
+}
+.correct {
+    background-color: #4CAF50 !important;
+    color: white;
+}
+
+.wrong {
+    background-color: #E53935 !important;
+    color: white;
+}
+.score{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
